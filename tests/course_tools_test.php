@@ -20,13 +20,6 @@ use local_remindstudio\engine\scanner;
 use local_remindstudio\engine\sender;
 use local_remindstudio\form\rule_form;
 
-/**
- * Tests for what the course pages use: recipes, editing, summaries, the forecast, opting out, backup and restore.
- *
- * @package    local_remindstudio
- * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(recipes::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(rule::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(summary::class)]
@@ -34,6 +27,20 @@ use local_remindstudio\form\rule_form;
 #[\PHPUnit\Framework\Attributes\CoversClass(optout::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(rule_form::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\restore_local_remindstudio_plugin::class)]
+/**
+ * Tests for what the course pages use: recipes, editing, summaries, the forecast, opting out, backup and restore.
+ *
+ * @package    local_remindstudio
+ * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_remindstudio\recipes
+ * @covers     \local_remindstudio\rule
+ * @covers     \local_remindstudio\summary
+ * @covers     \local_remindstudio\forecast
+ * @covers     \local_remindstudio\optout
+ * @covers     \local_remindstudio\form\rule_form
+ * @covers     \restore_local_remindstudio_plugin
+ */
 final class course_tools_test extends \advanced_testcase {
     /** @var int 2026-01-01 12:00 UTC. */
     private const NOW = 1767268800;
