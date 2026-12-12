@@ -22,19 +22,25 @@ use local_remindstudio\engine\scanner;
 use local_remindstudio\engine\sender;
 use local_remindstudio\task\send_batch;
 
-/**
- * Tests for checking rules and sending reminders.
- *
- * @package    local_remindstudio
- * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(scanner::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(sender::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(rule::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(placeholders::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(observer::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(privacy\provider::class)]
+/**
+ * Tests for checking rules and sending reminders.
+ *
+ * @package    local_remindstudio
+ * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_remindstudio\engine\scanner
+ * @covers     \local_remindstudio\engine\sender
+ * @covers     \local_remindstudio\rule
+ * @covers     \local_remindstudio\placeholders
+ * @covers     \local_remindstudio\observer
+ * @covers     \local_remindstudio\privacy\provider
+ */
 final class engine_test extends \advanced_testcase {
     /** @var int 2026-01-01 12:00 UTC. */
     private const NOW = 1767268800;

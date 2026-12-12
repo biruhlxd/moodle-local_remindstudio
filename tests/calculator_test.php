@@ -19,15 +19,17 @@ namespace local_remindstudio;
 use local_remindstudio\pace\calculator;
 use local_remindstudio\pace\course_settings;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(calculator::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(course_settings::class)]
 /**
  * Tests for each learner's dates and pace.
  *
  * @package    local_remindstudio
  * @copyright  2026 Biruh Alemnew <biruh@biruh.org>
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_remindstudio\pace\calculator
+ * @covers     \local_remindstudio\pace\course_settings
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(calculator::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(course_settings::class)]
 final class calculator_test extends \advanced_testcase {
     /** @var int 2026-01-01 12:00 UTC. */
     private const NOW = 1767268800;

@@ -99,7 +99,7 @@ if ($canmanage) {
         '',
         ['' => get_string('addrule', 'local_remindstudio')]
     );
-    $select->set_label(get_string('addrule', 'local_remindstudio'), ['class' => 'sr-only']);
+    $select->set_label(get_string('addrule', 'local_remindstudio'), ['class' => 'visually-hidden']);
     echo $OUTPUT->render($select);
     $pause = $settings->paused ? 'resume' : 'pause';
     echo html_writer::div($OUTPUT->single_button(
